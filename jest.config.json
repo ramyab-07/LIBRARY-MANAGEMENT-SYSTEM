@@ -1,0 +1,10 @@
+{
+  "testEnvironment": "jsdom",
+  "setupFilesAfterEnv": ["<rootDir>/src/setupTests.js"],
+  "moduleNameMapping": {
+    "canvas": false
+  },
+  "testEnvironmentOptions": {
+    "resources": "usable"
+  }
+}
